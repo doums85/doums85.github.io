@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.findhim.verif",
+    "sha256_cert_fingerprints": ["7A:C7:C1:7A:AA:52:64:24:38:D7:D0:00:54:58:EC:31:E7:A3:EC:F5:E3:FF:9E:AD:5F:03:CC:76:B5:5D:09:59"]
+  }
+}]
